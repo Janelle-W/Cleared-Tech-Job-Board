@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Community Job Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap">
+    <h1>Community Job Tracker</h1>
+    <div class="actions">
+      <a id="submitReferral" target="_blank" rel="noopener">+ Submit Referral</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Job Listings</h2>
+      <div class="filters">
+        <input id="q" placeholder="Search company or position" />
+        <select id="clearance">
+          <option value="">Any clearance</option>
+          <option value="none">No Clearance</option>
+          <option value="public trust">Public Trust</option>
+          <option value="secret">Secret</option>
+          <option value="top secret">Top Secret</option>
+          <option value="ts/sci">TS/SCI</option>
+          <option value="confidential">Confidential</option>
+        </select>
+        <select id="location">
+          <option value="">Any location</option>
+        </select>
+        <select id="status">
+          <option value="">Any status</option>
+          <option value="active">Active only</option>
+          <option value="closed">Closed only</option>
+        </select>
+      </div>
+      <div id="job-container" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>People Willing to Give Referrals</h2>
+      <div id="referral-container" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
